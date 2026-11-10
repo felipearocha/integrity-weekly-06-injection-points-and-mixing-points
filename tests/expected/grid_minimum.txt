@@ -1,0 +1,4 @@
+spot: 9.0 mm, 0.05 mm/yr, 96.0 yr
+grid min: 6.1 mm, 0.53 mm/yr, 3.6 yr
+thinnest: 6 o'clock, 150 mm past nozzle
+under 7.0 mm: 2 of 32
